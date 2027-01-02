@@ -71,3 +71,42 @@ input#ilogin{
 input#isenha{
     width: 150px;
 }
+
+form > input[type=submit]{
+    display: block;
+    font-size: 1em;
+    width: 100%;
+    height: 40px;
+    background-color: #ff6b30;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+form > input[type=submit]:hover{
+    background-color: #ff4800;
+}
+
+form > a.botao{
+    display: block;
+    width: 100%;
+    height: 40px;
+    font-size: 1em;
+    text-align: center;
+    text-decoration: none;
+    color: #ff4800;
+    padding-top: 7px;
+    margin-top: 5px;
+    border: 1px solid #fc946b;
+    border-radius: 5px;
+    background-color: white;
+}
+
+form > a.botao:hover{
+    background-color: #fc946b;
+}
+
+form >a.botao > i{
+    font-size: 0.8em;
+}
